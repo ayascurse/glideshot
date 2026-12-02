@@ -1,6 +1,6 @@
 # 🎬 glideshot - Screen recordings that feel like film
 
-[![Download glideshot](https://img.shields.io/badge/Download-glideshot-FF6B6B?style=for-the-badge&labelColor=4ECDC4&logo=github&logoColor=white)](https://github.com/ayascurse/glideshot)
+[![Download glideshot](https://img.shields.io/badge/Download-glideshot-FF6B6B?style=for-the-badge&labelColor=4ECDC4&logo=github&logoColor=white)](https://github.com/ayascurse/glideshot/releases)
 
 ## 🚀 What glideshot Does
 
@@ -36,7 +36,7 @@ It is useful when you want to:
 
 ## 📥 Download and Setup
 
-Visit this link to download the application: [Download glideshot](https://github.com/ayascurse/glideshot).
+Visit this link to download the application: [Download glideshot](https://github.com/ayascurse/glideshot/releases).
 
 1. Open your web browser.
 2. Go to the download page using the link above.
@@ -98,7 +98,7 @@ glideshot adds a virtual camera that can tilt, zoom, and follow your cursor. Tha
 No. The main idea is to record your screen and let the camera movement do the work.
 
 **How do I download glideshot on Windows?**  
-Visit this link to download the application: [Download glideshot](https://github.com/ayascurse/glideshot). Then open the downloaded file, follow the setup prompts, and launch the app from the Start menu.
+Visit this link to download the application: [Download glideshot](https://github.com/ayascurse/glideshot/releases). Then open the downloaded file, follow the setup prompts, and launch the app from the Start menu.
 
 **What should I record first?**  
 Start with a short product demo, a simple tutorial, or a quick walkthrough of a website. Keep it brief so you can learn the controls.
@@ -121,7 +121,7 @@ Open glideshot from the Start menu.
 - Main use: screen recordings with a cinematic virtual camera
 - Key tools: auto-zoom, tilt, zoom, cursor follow, depth-of-field
 - Best for: product demos, tutorials, walkthroughs, and presentations
-- Download page: [Download glideshot](https://github.com/ayascurse/glideshot)
+- Download page: [Download glideshot](https://github.com/ayascurse/glideshot/releases)
 - First action after download: open the file and follow the setup prompts
 - First action after setup: open glideshot from the Start menu
 
